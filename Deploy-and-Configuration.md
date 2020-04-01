@@ -44,7 +44,7 @@ az ad user create --display-name "Teams Meetings Manager" --user-principal-name 
 Replace `yourtenantname` with the REAL name of your Azure AD tenant.
 **Please note that you have to assign the user a license that includes Microsoft Teams.**
 
-Take note of the _UPN_ (UserPrincipalName) and of the _password_ of the created user, you'll need those info when deployng the **ARM template** (_Coming Soon..._).
+Take note of the _UPN_ (UserPrincipalName) and of the _password_ of the created user, you'll need those info when deployng the **ARM template**.
 
 At this point, you should have the following info:
  - AppId (aka ClientId)
