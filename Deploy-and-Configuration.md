@@ -51,14 +51,10 @@ At this point, you should have the following info:
  - User Principal Name
  - User Password
 
-You just need one info more, your tenantId. To retrieve it, run the following command:
-```
-az account show
-```
-Take note of the `tenantId` from the output.
-
 ## Deploy required resources
-Coming Soon...
+You can deploy all the required resources and configuration clicking the button below. You'll be redirected to the Azure Portal and asked for additional info such as resource names, AppId, User UPN and User Password.
+
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fsaguar%2FTeamsMeetingsBooking%2Fmaster%2FARM%2520Template%2Fazuredeploy.json)
 
 ## Deploy Azure Function Code
 You can deploy the Azure Function directly from Visual Studio or Visual Studio Code.
