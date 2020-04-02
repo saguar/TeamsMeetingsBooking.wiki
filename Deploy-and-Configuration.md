@@ -17,21 +17,21 @@ Once the Cloud Shell is fully loaded, you should see something like this:
 
 To create an _App Registration_, run the following command in the _Cloud Shell_
 ```
-az ad app create --display-name "Meetings Manager Function"
+az ad ap create --display-name "Meetings Manager Function"
 ```
 From the output of the command, take note of the `appId`, you'll need it in the following commands.
 Now we have an _App Registration_ and need to set correct permissions on it. 
 Set the app as a _Public Client_:
 ```
-az add app update --id appId --set publicClient=true
+az ad app update --id appId --set publicClient=true
 ```
 Add Microsoft Graph API required permissions. Note that all the guids in the following command are FIXED. You have only to replace the `appId`:
 ```
-az add app permission add --id appId --api 00000003-0000-0000-c000-000000000000 --api-permissions a65f2972-a4f8-4f5e-afd7-69ccb046d5dc=Scope e1fe6dd8-ba31-4d61-89e7-88639da4683d=Scope
+az ad app permission add --id appId --api 00000003-0000-0000-c000-000000000000 --api-permissions a65f2972-a4f8-4f5e-afd7-69ccb046d5dc=Scope e1fe6dd8-ba31-4d61-89e7-88639da4683d=Scope
 ```
 Grant the permissions:
 ```
-az ad app permission admin-consent --id appId
+az ad ap permission admin-consent --id appId
 ```
 
 ## Create a Power User
