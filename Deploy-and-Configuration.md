@@ -52,7 +52,17 @@ At this point, you should have the following info:
  - User Password
 
 ## Deploy required resources
-You can deploy all the required resources and configuration clicking the button below. You'll be redirected to the Azure Portal and asked for additional info such as resource names, AppId, User UPN and User Password.
+You can deploy all the required resources and configuration clicking the button below. You'll be redirected to the Azure Portal and asked for the following info:
+ - **Subscription**: the subscription where you want to deploy the required resources
+ - **Resource Group**: the Resource Group where you want to deploy the required resources. You can select an existing one or create a new one
+ - **Location**: the location of the new/selected Resource Group
+ - **Appinsights_name**: desired name for the AppInsights resource. 1-260 chars, can't use '%&\?/', can't end with space or period.
+ - **Function_name**: desired name for the Function App resource. Globally unique, 2-60 chars, alphanumerics and hyphens, can't start or end with hyphen.
+ - **Keyvault_name**: desired name for the KeyVault resource. Globally unique, 3-24 chars, alphanumerics and hyphens, start with letter, end with letter or digit, can't contain consecutive hyphens.
+ - **Storage_name**: desired name for the Storage Account resource. Globally unique, 3-24 chars, lowrcase letters and numbers.
+ - **Userpassword_secret_value**: the password of the created user. Will be stored as a secret in the KeyVault.
+ - **App Id**: the application id (aka client id) of the App Registration you created on Azure AD. It's a GUID.
+ - **User_upn**: UPN/email of the user you created on Azure AD. Should be in the format username@tenantname.onmicrosoft.com
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fsaguar%2FTeamsMeetingsBooking%2Fmaster%2FARM%2520Template%2Fazuredeploy.json)
 
