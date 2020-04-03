@@ -82,7 +82,7 @@ dotnet publish BookFunc.sln -c Release
 ```
 Move to the created 'bin\Release\netcoreapp3.1\publish\' folder and zip its content. **Note: please don't zip the entire 'publish' folder, but just its content**. You can give the zip the name you want, i'll use 'publish.zip' for reference in next commands.
 
-![Zip publish folder content](/images/createpublishzip.jpg)
+![Zip publish folder content](images/createpublishzip.jpg)
 
 From the command line, change the current directory to the zip folder (the following path is just an example, use your real one):
 ```
