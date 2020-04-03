@@ -67,4 +67,37 @@ You can deploy all the required resources and configuration clicking the button 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fsaguar%2FTeamsMeetingsBooking%2Fmaster%2FARM%2520Template%2Fazuredeploy.json)
 
 ## Deploy Azure Function Code
-You can deploy the Azure Function directly from Visual Studio or Visual Studio Code.
+First of all, clone this repo:
+```
+git clone https://github.com/saguar/TeamsMeetingsBooking.git
+```
+By default, a folder named 'TeamsMeetingsBooking' is created in the current working directory.
+
+Download and install the .NET Core SDK from https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.201-windows-x64-installer
+Download and install the Azure CLI from https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest
+
+Open a command prompt (Powerhsell, CMD, Bash, etc) and move into the 'TeamsMeetingsBooking\Function\BookFunc' folder. Build the Function App running the following command:
+```
+dotnet publish BookFunc.sln -c Release
+```
+Move to the created 'bin\Release\netcoreapp3.1\publish\' folder and zip its content. **Note: please don't zip the entire 'publish' folder, but just its content**. You can give the zip the name you want, i'll use 'publish.zip' for reference in next commands.
+
+![Zip publish folder content](/images/createpublishzip.jpg)
+
+From the command line, change the current directory to the zip folder (the following path is just an example, use your real one):
+```
+cd c:\mypath\TeamsMeetingsBooking\Function\BookFunc\bin\Release\netcoreapp3.1\publish
+```
+Now, login to the Azure CLI:
+```
+az login
+```
+When the login process completes, you're ready to deploy the function app. Run the following command:
+```
+az functionapp deployment source config-zip -g {resourceGroupName} -n {functionAppName} --src {pathToTheZipFile}
+```
+Yout Function App should be visible in the Azure Portal and ready to be invoked!
+
+**Please, remember the following prerequisite/requirements:**
+ - The user you created, MUST HAVE a Teams License assigned
+ - To let people join meetings without any license or software to download, you must change some settings in the Teams Administration Portal. You can follow the instructions here: https://github.com/saguar/TeamsMeetingsBooking/wiki/Microsoft-Teams-administration
