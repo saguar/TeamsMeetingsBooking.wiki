@@ -2,8 +2,10 @@ Welcome to the TeamsMeetingsBooking wiki!
 
 Please give a look into specific pages for more information about the solution:
 
-* [Solution Overview](https://github.com/saguar/TeamsMeetingsBooking/wiki/Solution-overview)
+* [1. Solution Overview](https://github.com/saguar/TeamsMeetingsBooking/wiki/Solution-overview)
 
-* [Deploy and Configuration](https://github.com/saguar/TeamsMeetingsBooking/wiki/Deploy-and-Configuration)
+* [2. Before to start](https://github.com/saguar/TeamsMeetingsBooking/wiki/Before-to-start)
 
-* [Microsoft Teams Settings](https://github.com/saguar/TeamsMeetingsBooking/wiki/Microsoft-Teams-administration)
+* [3. Microsoft Teams Settings](https://github.com/saguar/TeamsMeetingsBooking/wiki/Microsoft-Teams-administration)
+
+* [4. Deploy and Configuration](https://github.com/saguar/TeamsMeetingsBooking/wiki/Deploy-and-Configuration)
